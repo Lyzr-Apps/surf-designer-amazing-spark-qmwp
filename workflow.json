@@ -1,0 +1,35 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "User Query",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "productlens_agent",
+        "type": "Agent",
+        "label": "ProductLens Research Agent",
+        "nodeCategory": "agent",
+        "agent_id": "699eba5afb412608ab72353a"
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Research Output",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      {
+        "source": "input_node",
+        "target": "productlens_agent"
+      },
+      {
+        "source": "productlens_agent",
+        "target": "output_node"
+      }
+    ]
+  }
+}

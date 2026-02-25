@@ -1,0 +1,11 @@
+{
+  "agents": {
+    "productlens_research_agent": {
+      "agent_id": "699eba5afb412608ab72353a",
+      "name": "ProductLens Research Agent",
+      "provider": "perplexity",
+      "model": "sonar-pro",
+      "type": "single"
+    }
+  }
+}

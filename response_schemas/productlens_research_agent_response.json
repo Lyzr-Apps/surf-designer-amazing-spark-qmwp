@@ -1,0 +1,22 @@
+{
+  "agent_name": "ProductLens Research Agent",
+  "agent_id": "699eba5afb412608ab72353a",
+  "description": "Conversational UI research and ideation agent that searches the web for product UIs, design patterns, competitor analyses, and trend data. Provides visual summaries, comparative breakdowns, best practice recommendations, and feature ideation.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "response": "string"
+  },
+  "example_response": {
+    "response": "The complete research response in markdown format with structured sections, tables, comparisons, and recommendations"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}
